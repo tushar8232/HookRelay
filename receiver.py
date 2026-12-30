@@ -9,4 +9,4 @@ def home():
 @app.post("/hook")
 def receive_hook(payload: dict):
     print(payload)
-    return {"ok: True"}
+    return {"ok": True}
